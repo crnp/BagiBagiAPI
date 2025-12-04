@@ -1,0 +1,18 @@
+{
+  "name": "bagibagi-webhook-server",
+  "version": "1.0.0",
+  "description": "Webhook server for bagibagi donations to Roblox",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["webhook", "bagibagi", "roblox"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
